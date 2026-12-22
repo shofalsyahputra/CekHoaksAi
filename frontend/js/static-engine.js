@@ -173,7 +173,7 @@
 
   async function loadModelWeights() {
     if (modelDataCache) return modelDataCache;
-    const candidates = ["../backend/model_weights.json", "./data/model_weights.json", "/CekHoaks/backend/model_weights.json"];
+    const candidates = ["../backend/model_weights.json", "./data/model_weights.json", "/CekHoaksAi/backend/model_weights.json"];
     for (const url of candidates) {
       try {
         const res = await originalFetch(url);
@@ -494,7 +494,7 @@
       }
 
       if (!radarCache) {
-        const cacheCandidates = ["../backend/cache/trending_cache.json", "./data/trending_cache.json", "/CekHoaks/backend/cache/trending_cache.json"];
+        const cacheCandidates = ["../backend/cache/trending_cache.json", "./data/trending_cache.json", "/CekHoaksAi/backend/cache/trending_cache.json"];
         for (const cUrl of cacheCandidates) {
           try {
             const r = await originalFetch(cUrl);
